@@ -13,642 +13,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <!-- Custom CSS -->
     <link rel="stylesheet" href="styles.css">
-     <style>
-        /* Header Styles */
-    
-
-        /* Quick Contact Banner */
-        .quick-contact-banner {
-            background: linear-gradient(135deg, #667eea 0%, #1877f2 100%);
-            padding: 2rem;
-            border-radius: 20px;
-            color: white;
-            box-shadow: 0 15px 35px rgba(102, 126, 234, 0.3);
-        }
-
-        .quick-contact-item {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            text-align: left;
-        }
-
-        .contact-icon {
-            width: 60px;
-            height: 60px;
-            background: rgba(255, 255, 255, 0.2);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .contact-icon i {
-            font-size: 1.5rem;
-            color: white;
-        }
-
-        .quick-contact-item h5 {
-            margin-bottom: 0.25rem;
-            font-weight: 600;
-            font-size: 1rem;
-        }
-
-        .quick-contact-item p {
-            margin: 0;
-            opacity: 0.9;
-            font-size: 0.9rem;
-        }
-
-        /* Contact Info Card */
-        .contact-info-card,
-        .map-container,
-        .department-contacts {
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-            overflow: hidden;
-            height: 100%;
-        }
-
-        .card-header {
-            background: linear-gradient(135deg, #28a745, #20c997);
-            color: white;
-            padding: 1.5rem;
-            border-bottom: none;
-        }
-
-        .card-header h3 {
-            margin: 0;
-            font-size: 1.3rem;
-            font-weight: 600;
-        }
-
-        .card-body {
-            padding: 2rem;
-        }
-
-        /* Office Details */
-        .office-title {
-            color: #2c3e50;
-            font-size: 1.2rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-        }
-
-        .address-block {
-            background: #f8f9fa;
-            padding: 1.5rem;
-            border-radius: 10px;
-            border-left: 4px solid #28a745;
-        }
-
-        .address-block p {
-            margin-bottom: 0.5rem;
-        }
-
-        .address-block p:last-child {
-            margin-bottom: 0;
-        }
-
-        /* Contact Methods */
-        .contact-methods {
-            margin-top: 2rem;
-        }
-
-        .contact-method {
-            display: flex;
-            align-items: flex-start;
-            gap: 1rem;
-            margin-bottom: 2rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid #e9ecef;
-        }
-
-        .contact-method:last-child {
-            border-bottom: none;
-            margin-bottom: 0;
-            padding-bottom: 0;
-        }
-
-        .contact-method-icon {
-            width: 40px;
-            height: 40px;
-            background: linear-gradient(135deg, #007bff, #0056b3);
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-            margin-top: 0.2rem;
-        }
-
-        .method-details strong {
-            color: #2c3e50;
-            display: block;
-            margin-bottom: 0.5rem;
-        }
-
-        .method-details p {
-            margin: 0;
-            color: #6c757d;
-            line-height: 1.6;
-        }
-
-        .method-details a {
-            color: #007bff;
-            text-decoration: none;
-        }
-
-        .method-details a:hover {
-            text-decoration: underline;
-        }
-
-        /* Office Hours */
-        .office-hours h5 {
-            color: #2c3e50;
-            font-weight: 600;
-            margin-bottom: 1rem;
-        }
-
-        .hours-schedule {
-            background: #f8f9fa;
-            padding: 1.5rem;
-            border-radius: 10px;
-        }
-
-        .schedule-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0.75rem 0;
-            border-bottom: 1px solid #e9ecef;
-        }
-
-        .schedule-item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-
-        .schedule-item .day {
-            font-weight: 600;
-            color: #495057;
-        }
-
-        .schedule-item .time {
-            color: #28a745;
-            font-weight: 500;
-        }
-
-        /* Emergency Contacts */
-        .emergency-contacts h5 {
-            color: #dc3545;
-            font-weight: 600;
-            margin-bottom: 1rem;
-        }
-
-        .emergency-list {
-            background: #fff5f5;
-            padding: 1.5rem;
-            border-radius: 10px;
-            border-left: 4px solid #dc3545;
-        }
-
-        .emergency-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0.5rem 0;
-            border-bottom: 1px solid #f8d7da;
-        }
-
-        .emergency-item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-
-        .emergency-item .service {
-            color: #495057;
-            font-weight: 500;
-        }
-
-        .emergency-item .number {
-            color: #dc3545;
-            font-weight: 600;
-        }
-
-        /* Map Container */
-        .map-wrapper {
-            position: relative;
-            width: 100%;
-            height: 400px;
-            border-radius: 10px;
-            overflow: hidden;
-        }
-
-        .map-wrapper iframe {
-            border-radius: 10px;
-        }
-
-        .map-info {
-            padding: 1.5rem;
-            background: #f8f9fa;
-        }
-
-        .directions-info h5 {
-            color: #2c3e50;
-            font-weight: 600;
-            margin-bottom: 1rem;
-        }
-
-        .directions-list {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .directions-list li {
-            padding: 0.75rem 0;
-            border-bottom: 1px solid #e9ecef;
-            position: relative;
-            padding-left: 1.5rem;
-        }
-
-        .directions-list li:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-
-        .directions-list li::before {
-            content: '→';
-            position: absolute;
-            left: 0;
-            color: #28a745;
-            font-weight: bold;
-        }
-
-        /* Department Contacts */
-        .department-contacts .card-header {
-            background: linear-gradient(135deg, #007bff, #28a745);
-        }
-
-        .dept-card {
-            background: #f8f9fa;
-            padding: 2rem;
-            border-radius: 15px;
-            text-align: center;
-            height: 100%;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border: 1px solid #e9ecef;
-        }
-
-        .dept-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
-            background: white;
-        }
-
-        .dept-icon {
-            width: 80px;
-            height: 80px;
-            background: linear-gradient(135deg, #007bff, #0056b3);
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 1.5rem;
-            transition: background 0.3s ease;
-        }
-
-        .dept-card:hover .dept-icon {
-            background: linear-gradient(135deg, #28a745, #20c997);
-        }
-
-        .dept-icon i {
-            font-size: 2rem;
-        }
-
-        .dept-card h5 {
-            color: #2c3e50;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            font-size: 1.1rem;
-        }
-
-        .dept-card p {
-            margin-bottom: 0.5rem;
-            color: #6c757d;
-            font-size: 0.9rem;
-        }
-
-        .dept-card p:last-child {
-            margin-bottom: 0;
-        }
-
-        .dept-card i {
-            color: #007bff;
-            margin-right: 0.5rem;
-            width: 16px;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 992px) {
-            .page-title {
-                font-size: 2.5rem;
-            }
-
-            .quick-contact-item {
-                justify-content: center;
-                text-align: center;
-                margin-bottom: 1.5rem;
-            }
-
-            .contact-icon {
-                margin-bottom: 0;
-            }
-
-            .map-wrapper {
-                height: 300px;
-            }
-        }
-
-        @media (max-width: 768px) {
-            .page-title {
-                font-size: 2rem;
-            }
-
-            .quick-contact-banner {
-                padding: 1.5rem;
-            }
-
-            .quick-contact-item {
-                flex-direction: column;
-                gap: 0.5rem;
-            }
-
-            .contact-icon {
-                width: 50px;
-                height: 50px;
-            }
-
-            .contact-icon i {
-                font-size: 1.2rem;
-            }
-
-            .card-body {
-                padding: 1.5rem;
-            }
-
-            .contact-method {
-                flex-direction: column;
-                text-align: center;
-                gap: 0.5rem;
-            }
-
-            .contact-method-icon {
-                margin: 0 auto 0.5rem;
-            }
-
-            .schedule-item {
-                flex-direction: column;
-                gap: 0.25rem;
-                text-align: center;
-            }
-
-            .emergency-item {
-                flex-direction: column;
-                gap: 0.25rem;
-                text-align: center;
-            }
-
-            .dept-card {
-                padding: 1.5rem;
-                margin-bottom: 1rem;
-            }
-
-            .dept-icon {
-                width: 60px;
-                height: 60px;
-                margin-bottom: 1rem;
-            }
-
-            .dept-icon i {
-                font-size: 1.5rem;
-            }
-        }
-
-        @media (max-width: 576px) {
-            .page-header {
-                padding: 3rem 0 1.5rem;
-            }
-
-            .page-title {
-                font-size: 1.8rem;
-            }
-
-            .quick-contact-banner {
-                padding: 1rem;
-            }
-
-            .contact-icon {
-                width: 45px;
-                height: 45px;
-            }
-
-            .contact-icon i {
-                font-size: 1rem;
-            }
-
-            .quick-contact-item h5 {
-                font-size: 0.9rem;
-            }
-
-            .quick-contact-item p {
-                font-size: 0.8rem;
-            }
-
-            .map-wrapper {
-                height: 250px;
-            }
-
-            .directions-list li {
-                font-size: 0.9rem;
-            }
-
-            .dept-card {
-                padding: 1rem;
-            }
-
-            .dept-icon {
-                width: 50px;
-                height: 50px;
-            }
-
-            .dept-icon i {
-                font-size: 1.2rem;
-            }
-
-            .dept-card h5 {
-                font-size: 1rem;
-            }
-
-            .dept-card p {
-                font-size: 0.8rem;
-            }
-        }
-
-        /* Animation Classes */
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .contact-info-card,
-        .map-container,
-        .department-contacts {
-            animation: fadeIn 0.6s ease-out;
-        }
-
-        .dept-card {
-            animation: fadeInUp 0.6s ease-out;
-        }
-
-        .dept-card:nth-child(2) {
-            animation-delay: 0.1s;
-        }
-
-        .dept-card:nth-child(3) {
-            animation-delay: 0.2s;
-        }
-
-        .dept-card:nth-child(4) {
-            animation-delay: 0.3s;
-        }
-
-        .dept-card:nth-child(5) {
-            animation-delay: 0.4s;
-        }
-
-        .dept-card:nth-child(6) {
-            animation-delay: 0.5s;
-        }
-
-        @keyframes fadeIn {
-            from {
-                opacity: 0;
-            }
-            to {
-                opacity: 1;
-            }
-        }
-
-        /* Accessibility Improvements */
-        .contact-method-icon,
-        .contact-icon,
-        .dept-icon {
-            transition: transform 0.2s ease;
-        }
-
-        .contact-method-icon:hover,
-        .contact-icon:hover,
-        .dept-icon:hover {
-            transform: scale(1.05);
-        }
-
-        /* Focus States */
-        .dept-card:focus,
-        .contact-method:focus {
-            outline: 2px solid #007bff;
-            outline-offset: 2px;
-        }
-
-        /* Print Styles */
-        @media print {
-            .page-header,
-            .footer-section,
-            .quick-contact-banner {
-                background: none !important;
-                color: black !important;
-                box-shadow: none !important;
-            }
-
-            .contact-info-card,
-            .map-container,
-            .department-contacts {
-                box-shadow: none;
-                border: 1px solid #ddd;
-                break-inside: avoid;
-                margin-bottom: 1rem;
-            }
-
-            .dept-card {
-                box-shadow: none;
-                border: 1px solid #ddd;
-            }
-
-            .map-wrapper {
-                display: none;
-            }
-
-            .map-info {
-                border: 1px solid #ddd;
-                border-radius: 5px;
-            }
-        }
-
-        /* Custom Scrollbar for better UX */
-        .card-body {
-            scrollbar-width: thin;
-            scrollbar-color: #007bff #f1f1f1;
-        }
-
-        .card-body::-webkit-scrollbar {
-            width: 6px;
-        }
-
-        .card-body::-webkit-scrollbar-track {
-            background: #f1f1f1;
-            border-radius: 3px;
-        }
-
-        .card-body::-webkit-scrollbar-thumb {
-            background: #007bff;
-            border-radius: 3px;
-        }
-
-        .card-body::-webkit-scrollbar-thumb:hover {
-            background: #0056b3;
-        }
-
-        /* Loading Animation for Map */
-        .map-wrapper::before {
-            content: 'Loading Map...';
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            z-index: 1;
-            background: rgba(255, 255, 255, 0.9);
-            padding: 1rem 2rem;
-            border-radius: 5px;
-            font-weight: 500;
-            color: #6c757d;
-        }
-
-        .map-wrapper iframe {
-            position: relative;
-            z-index: 2;
-        }
-    </style>
 </head>
 <body>
     <!-- Header Section -->
@@ -659,7 +23,7 @@
                 <div class="header-content">
                     <!-- Logo Section -->
                     <div class="logo-section">
-                        <img src="./assets/home/logo.jpg" alt="SMC Logo" class="logo-img">
+                        <img src="../assets/Image/logo.jpg" alt="SMC Logo" class="logo-img">
                         <div class="logo-text">
                             <span class="hindi-text">Singrauli Municipal Corporation</span>
                             <span class="english-text">नगर पालिका निगम, सिंगरौली</span>
@@ -715,7 +79,7 @@
                     <div class="nav-menu" id="navMenu">
                         <ul class="nav-links">
                             <li class="nav-item">
-                                <a href="./index.html#home" class="nav-link">
+                                <a href="../assets/index.html" class="nav-link">
                                     <i class="fas fa-home"></i> Home
                                 </a>
                             </li>                           
@@ -724,19 +88,19 @@
                                     <i class="fas fa-building"></i> Corporation
                                 </a>
                                 <ul class="dropdown-menu" aria-labelledby="corporationDropdown">
-                                    <li><a class="dropdown-item" href="./Commissioner.html">
+                                    <li><a class="dropdown-item" href="../Commissioner/Commissioner.html">
                                         <i class="fas fa-user-tie"></i> Commissioner
                                     </a></li>
-                                    <li><a class="dropdown-item" href="./Mayor.html">
+                                    <li><a class="dropdown-item" href="../Mayor/Mayor.html">
                                         <i class="fas fa-user-graduate"></i> Mayor
                                     </a></li>
-                                    <li><a class="dropdown-item" href="./RTI.html">
+                                    <li><a class="dropdown-item" href="../RTI/RTI.html">
                                         <i class="fas fa-info-circle"></i> RTI
                                     </a></li>
-                                    <li><a class="dropdown-item" href="./PrivacyPolicy.html">
+                                    <li><a class="dropdown-item" href="../PrivacyPolicy/PrivacyPolicy.html">
                                         <i class="fas fa-shield-alt"></i> Privacy Policy
                                     </a></li>
-                                    <li><a class="dropdown-item" href="./User_Guidlines.html">
+                                    <li><a class="dropdown-item" href="../UserGuidline/User_Guidlines.html">
                                         <i class="fas fa-book"></i> User Guidelines
                                     </a></li>
                                 </ul>
@@ -747,43 +111,44 @@
                                     <i class="fas fa-sitemap"></i> Departments
                                 </a>
                                 <ul class="dropdown-menu" aria-labelledby="departmentDropdown">
-                                    <li><a class="dropdown-item" href="./NagarNegam.html">
+                                    <li><a class="dropdown-item" href="../NagarNigam/NagarNegam.html ">
+                                        
                                         <i class="fas fa-building-columns"></i> Nagar Nigam
                                     </a></li>
                                 </ul>
                             </li>
                             <li class="nav-item">
-                                <a href="./Hoarding.html" class="nav-link">
+                                <a href="../Hoarding/Hoarding.html" class="nav-link">
                                     <i class="fas fa-city"></i> Hoarding
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="./CityInfo.html" class="nav-link">
+                                <a href="../CityInformation/CityInfo.html" class="nav-link">
                                     <i class="fas fa-city"></i> City Info
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="./Tender.html" class="nav-link">
+                                <a href="../Tender/Tender.html" class="nav-link">
                                     <i class="fas fa-file-contract"></i> Tender
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="./Recruitment.html" class="nav-link">
+                                <a href="../Recuritment/Recruitment.html" class="nav-link">
                                     <i class="fas fa-users"></i> Recruitment
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="./FAQ.html" class="nav-link">
+                                <a href="../FAQ/FAQ.html" class="nav-link">
                                     <i class="fas fa-question-circle"></i> FAQ
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="./index.html" class="nav-link">
+                                <a href="../assets/index.html#gallery" class="nav-link">
                                     <i class="fas fa-images"></i> Events & Gallery
                                 </a>
                             </li>
                             <li class="nav-item">
-                                <a href="./Contact.html" class="nav-link">
+                                <a href="../Contact/Contact.html" class="nav-link">
                                     <i class="fas fa-phone-alt"></i> Contact Us
                                 </a>
                             </li>
@@ -1089,6 +454,6 @@
 
     <!-- Bootstrap JS -->
     <!-- Custom JavaScript -->
-    <script src="script.js"></script>
+    <script src="../assets/js/script.js"></script>
 </body>
 </html>

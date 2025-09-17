@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
-  // ✅ Reusable function to close menu
+  // Reusable function to close menu
   function closeMobileMenu() {
     toggleButton.classList.remove("active");
     navMenu.classList.remove("active");

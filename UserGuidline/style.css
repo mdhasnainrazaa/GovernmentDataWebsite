@@ -1,0 +1,751 @@
+/* Clean CSS for Singrauli Municipal Corporation - User Guidelines */
+
+/* CSS Variables */
+:root {
+    --primary-color: #009dff;
+    --primary-dark: #0056b3;
+    --secondary-color: #28a745;
+    --success-color: #28a745;
+    --danger-color: #dc3545;
+    --text-dark: #333;
+    --text-light: #666;
+    --text-muted: #999;
+    --background-light: #f8f9fa;
+    --background-white: #ffffff;
+    --border-color: #e9ecef;
+    --shadow-light: 0 2px 8px rgba(0,0,0,0.1);
+    --shadow-medium: 0 5px 20px rgba(0,0,0,0.1);
+    --border-radius: 12px;
+    --transition: all 0.3s ease;
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--background-light);
+}
+
+/* Header Section */
+.header-section {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    box-shadow: var(--shadow-medium);
+}
+
+/* Top Header */
+.top-header {
+    padding: 1.5rem 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo Section */
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+    transition: var(--transition);
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.hindi-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.english-text {
+    font-size: 18px;
+    color: #e3f2fd;
+    opacity: 0.9;
+}
+
+/* Social Section */
+.social-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.contact-info {
+    display: flex;
+    gap: 20px;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.helpline-info,
+.email-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.social-media-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-media-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: white;
+    text-decoration: none;
+    transition: var(--transition);
+    font-size: 16px;
+    border: 2px solid rgba(255,255,255,0.3);
+}
+
+.social-media-icon.facebook { background: rgba(24, 119, 242, 0.8); }
+.social-media-icon.instagram { background: linear-gradient(45deg, rgba(240, 148, 51, 0.8), rgba(188, 24, 136, 0.8)); }
+.social-media-icon.youtube { background: rgba(255, 0, 0, 0.8); }
+.social-media-icon.twitter { background: rgba(29, 161, 242, 0.8); }
+.social-media-icon.gmail { background: rgba(234, 67, 53, 0.8); }
+
+.social-media-icon:hover {
+    transform: translateY(-3px) scale(1.1);
+}
+
+/* Navigation Bar */
+.navigation-bar {
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+/* Mobile Menu Toggle */
+.mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.hamburger-line {
+    width: 25px;
+    height: 3px;
+    background: var(--primary-color);
+    margin: 3px 0;
+    transition: var(--transition);
+    border-radius: 2px;
+}
+
+.mobile-menu-toggle.active .hamburger-line:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+
+.mobile-menu-toggle.active .hamburger-line:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-toggle.active .hamburger-line:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+/* Navigation Menu */
+.nav-links {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-item {
+    position: relative;
+}
+
+.nav-link {
+    display: block;
+    padding: 15px 20px;
+    color: var(--text-dark);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: var(--transition);
+    border-radius: 8px;
+    margin: 0 2px;
+}
+
+.nav-link:hover {
+    background: var(--primary-color);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.nav-link i {
+    margin-right: 8px;
+    font-size: 12px;
+}
+
+/* Dropdown Styles */
+.dropdown-menu {
+    border: none;
+    box-shadow: var(--shadow-medium);
+    border-radius: 8px;
+    padding: 0.5rem 0;
+    background: white;
+    min-width: 220px;
+    margin-top: 5px;
+}
+
+.dropdown-item {
+    padding: 12px 20px;
+    transition: var(--transition);
+    font-size: 13px;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dropdown-item:hover {
+    background-color: var(--primary-color);
+    color: white;
+    transform: translateX(5px);
+}
+
+.dropdown-item i {
+    width: 16px;
+    text-align: center;
+}
+
+/* User Guidelines Section */
+.guidelines-section {
+    padding: 80px 0;
+    min-height: calc(100vh - 200px);
+}
+
+.guidelines-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.guidelines-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+
+.guidelines-header p {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.guideline-item {
+    background: var(--background-white);
+    border: 1px solid var(--border-color);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.guideline-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(to bottom, var(--primary-color), var(--primary-dark));
+}
+
+.guideline-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.guideline-item h3 {
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.guideline-item h3 i {
+    font-size: 1.2rem;
+}
+
+.guideline-item p {
+    font-size: 1rem;
+    color: var(--text-dark);
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.guideline-item ul {
+    padding-left: 0;
+    list-style: none;
+}
+
+.guideline-item ul li {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 12px;
+    font-size: 1rem;
+    color: var(--text-dark);
+    line-height: 1.7;
+}
+
+.guideline-item ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--primary-color);
+    border-radius: 50%;
+}
+
+.guideline-item ul li.success::before {
+    content: '✓';
+    width: auto;
+    height: auto;
+    font-weight: bold;
+    color: var(--success-color);
+    top: 0;
+    background: none;
+}
+
+.guideline-item ul li.danger::before {
+    content: '✗';
+    width: auto;
+    height: auto;
+    font-weight: bold;
+    color: var(--danger-color);
+    top: 0;
+    background: none;
+}
+
+.guideline-item a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.guideline-item a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+/* Contact Info Card */
+.guideline-item .contact-info {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    padding: 25px;
+    border-radius: var(--border-radius);
+    margin-top: 15px;
+}
+
+.guideline-item .contact-info a {
+    color: white;
+    text-decoration: underline;
+}
+
+.guideline-item .contact-info a:hover {
+    opacity: 0.8;
+}
+
+/* Footer */
+footer {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    padding: 40px 0 20px;
+    margin-top: 80px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+footer a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* Mobile Menu Overlay */
+.mobile-menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.mobile-menu-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Responsive Design */
+
+/* Tablet and Mobile */
+@media (max-width: 991px) {
+    .mobile-menu-toggle {
+        display: flex;
+        z-index: 1001;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: min(350px, 85vw);
+        height: 100vh;
+        background: white;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+        transition: all 0.4s ease;
+        z-index: 1000;
+        overflow-y: auto;
+        padding-top: 80px;
+    }
+
+    .nav-menu.active {
+        right: 0;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 0;
+    }
+
+    .nav-item {
+        width: 100%;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-link {
+        padding: 18px 25px;
+        margin: 0;
+        border-radius: 0;
+        text-align: left;
+        font-size: 15px;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        min-height: 56px;
+        text-transform: none;
+        letter-spacing: normal;
+    }
+
+    .nav-link:hover {
+        background: var(--primary-color);
+        color: white;
+        transform: translateX(5px);
+    }
+
+    .nav-link i {
+        margin-right: 15px;
+        width: 20px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .dropdown-toggle::after {
+        content: '\f107';
+        font-family: 'Font Awesome 6 Free';
+        font-weight: 900;
+        border: none;
+        margin-left: auto;
+        transition: transform 0.3s ease;
+    }
+
+    .dropdown-toggle.active::after {
+        transform: rotate(180deg);
+    }
+
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        background: var(--background-light);
+        border-radius: 0;
+        margin-top: 0;
+        border: none;
+        box-shadow: none;
+        max-height: 0;
+        overflow: hidden;
+        transition: all 0.4s ease;
+        opacity: 0;
+    }
+
+    .dropdown-menu.show {
+        max-height: 400px;
+        padding: 10px 0;
+        opacity: 1;
+    }
+
+    .dropdown-item {
+        padding: 16px 45px;
+        font-size: 14px;
+        min-height: 50px;
+    }
+
+    .dropdown-item:hover {
+        background: var(--primary-color);
+        color: white;
+        transform: translateX(8px);
+    }
+
+    body.menu-open {
+        overflow: hidden;
+    }
+
+    /* Guidelines adjustments */
+    .guidelines-header h1 {
+        font-size: 2.2rem;
+    }
+    
+    .guideline-item {
+        padding: 25px;
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .top-header {
+        padding: 1rem 0;
+    }
+
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .social-section {
+        align-items: center;
+    }
+
+    .logo-section {
+        justify-content: center;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .hindi-text {
+        font-size: 20px;
+    }
+
+    .english-text {
+        font-size: 16px;
+    }
+
+    .logo-img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .social-media-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    .guidelines-section {
+        padding: 60px 0;
+    }
+    
+    .guidelines-header {
+        margin-bottom: 40px;
+    }
+    
+    .guidelines-header h1 {
+        font-size: 1.9rem;
+    }
+    
+    .guidelines-header p {
+        font-size: 1rem;
+    }
+    
+    .guideline-item {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .guideline-item h3 {
+        font-size: 1.2rem;
+    }
+    
+    .guideline-item .contact-info {
+        padding: 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .header-content {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
+
+    .logo-section {
+        justify-content: flex-start;
+        gap: 10px;
+    }
+
+    .logo-img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .hindi-text {
+        font-size: 16px;
+    }
+
+    .english-text {
+        font-size: 12px;
+    }
+
+    .social-section {
+        align-items: flex-end;
+    }
+
+    .social-media-icon {
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+    }
+
+    .contact-info {
+        font-size: 11px;
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .nav-menu {
+        width: min(320px, 90vw);
+    }
+
+    .nav-link {
+        padding: 16px 20px;
+        font-size: 14px;
+    }
+
+    .dropdown-item {
+        padding: 14px 35px;
+        font-size: 13px;
+    }
+
+    .guidelines-header h1 {
+        font-size: 1.7rem;
+    }
+    
+    .guideline-item {
+        padding: 15px;
+    }
+    
+    .guideline-item h3 {
+        font-size: 1.1rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}
+
+/* Focus styles for accessibility */
+.nav-link:focus,
+.social-media-icon:focus,
+.mobile-menu-toggle:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Print styles */
+@media print {
+    .header-section,
+    footer {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .mobile-menu-toggle,
+    .social-media-links {
+        display: none;
+    }
+}
